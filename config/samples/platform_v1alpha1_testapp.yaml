@@ -1,0 +1,9 @@
+apiVersion: platform.my.domain/v1alpha1
+kind: TestApp
+metadata:
+  labels:
+    app.kubernetes.io/name: testapp
+    app.kubernetes.io/managed-by: kustomize
+  name: testapp-sample
+spec:
+  # TODO(user): Add fields here
